@@ -1,0 +1,29 @@
+/* HEADER */
+.logo {
+    height: 55px;
+    width: auto;
+}
+
+/* HERO */
+.hero {
+    background: url('close-up-modernos-escritorio-edificios.jpg');
+    height: 60vh;
+}
+
+/* CARDS */
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .hero {
+        height: 40vh;
+    }
+}
